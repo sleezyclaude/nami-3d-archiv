@@ -1,0 +1,91 @@
+{
+ "punkte": {
+  "S1_front_silhouette": {
+   "score": 7.9,
+   "mess": "IoU 0.929"
+  },
+  "S2_gesicht_front": {
+   "score": 8.6,
+   "mess": "SSIM Gesicht 0.859"
+  },
+  "S3_farben": {
+   "score": 9.4,
+   "mess": "DeltaE {\"fell\": 7.0, \"creme\": 1.4, \"teal\": 4.6, \"pink\": 7.1}"
+  },
+  "S4_dreiviertel": {
+   "score": 8.1,
+   "mess": "Kopf-IoU Mittel 0.871, Gesichts-SSIM Mittel 0.836 (nur Kopf oberhalb Halstuch, Regel ab R4)",
+   "je": {
+    "r0.3": [
+     0.93,
+     0.852
+    ],
+    "r0.5": [
+     0.888,
+     0.823
+    ],
+    "r0.7": [
+     0.855,
+     0.819
+    ],
+    "l0.5": [
+     0.865,
+     0.843
+    ],
+    "l0.7": [
+     0.819,
+     0.844
+    ]
+   }
+  },
+  "S5_profil": {
+   "score": 6.6,
+   "mess": "Kopf-Profil IoU 0.799 (bbox-normiert)"
+  },
+  "S6_ruecken": {
+   "score": 10.0,
+   "mess": "IoU 0.964"
+  },
+  "S7_zusaetze": {
+   "score": 9.1,
+   "mess": "Blume Abstand 3 px, Flaeche x1.01; Tuch-IoU 0.861; Blume ohne Kontakt zum Kopf in: keiner Ansicht {\"front\": 0.96, \"q34_r0.3\": 0.89, \"q34_r0.5\": 0.84, \"q34_r0.7\": 0.82, \"q34_l0.5\": 0.56, \"q34_l0.7\": 0.46, \"side_stand\": 0.38}"
+  },
+  "S8_rute": {
+   "score": 6.5,
+   "mess": "Urteil: Rute jetzt kleine, flache Rolle mittig auf der Kruppe (Rueckenzeichnung gewinnt, Koordinator-Regel), Spirale von hinten lesbar, Creme nur als schmale Sichel (Urajiro). Von vorn nicht mehr sichtbar (Front-IoU 0,929), im Profil als Bausch auf dem Ruecken. Abzug: Spiral-Linie der Zeichnung fehlt, Rolle etwas klumpig."
+  },
+  "S9_linien": {
+   "score": 6.5,
+   "mess": "Urteil: Vorderbeine sind eigene Koerper mit eigener Tuschehuelle -> Beinlinien kommen in jeder Ansicht aus der Geometrie (3/4, Profil). Abzug: in der Front doppelt (Huelle + gezeichnete Linie), Brust/Bauchlinien weiter nur aus der Textur, im Profil Augen-/Wimpernlinien verzerrt."
+  },
+  "S10_mimik_sprechen": {
+   "score": 9.3,
+   "mess": "SSIM min 0.859, Mittel 0.864",
+   "je": {
+    "expr_happy": 0.859,
+    "expr_joy": 0.87,
+    "expr_sneaky": 0.866,
+    "expr_shock": 0.866,
+    "expr_sleep": 0.871,
+    "expr_think": 0.865,
+    "expr_wow": 0.861,
+    "expr_alert": 0.864,
+    "expr_guilty": 0.865,
+    "talk_front_01": 0.859,
+    "talk_front_09": 0.859,
+    "talk_front_04": 0.86
+   }
+  },
+  "S11_kamerafahrt": {
+   "score": 7.0,
+   "mess": "Urteil: keine Doppelaugen mehr (Zeichnungswechsel in 5-Grad-Fenster wie im Anime), Nase springt bei ~52 Grad Kopfwinkel auf (gewollt, kurz sichtbar), Profil-Auge verzerrt, sonst ruhig, kein Durchdringen."
+  }
+ },
+ "gesamt": 6.5,
+ "regel": "Gesamt = niedrigster Einzelwert",
+ "schwaechste3": [
+  "S8_rute",
+  "S9_linien",
+  "S5_profil"
+ ]
+}

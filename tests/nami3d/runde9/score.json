@@ -1,0 +1,91 @@
+{
+ "punkte": {
+  "S1_front_silhouette": {
+   "score": 10.0,
+   "mess": "IoU ohne Rutenfeld 0.988 (Regel ab R7); mit Rute 0.929"
+  },
+  "S2_gesicht_front": {
+   "score": 8.7,
+   "mess": "SSIM Gesicht 0.860"
+  },
+  "S3_farben": {
+   "score": 9.9,
+   "mess": "DeltaE {\"fell\": 5.8, \"creme\": 0.5, \"teal\": 3.3, \"pink\": 6.2}"
+  },
+  "S4_dreiviertel": {
+   "score": 8.3,
+   "mess": "Kopf-IoU Mittel 0.874, Gesichts-SSIM Mittel 0.844 (nur Kopf oberhalb Halstuch, Regel ab R4)",
+   "je": {
+    "r0.3": [
+     0.931,
+     0.857
+    ],
+    "r0.5": [
+     0.889,
+     0.834
+    ],
+    "r0.7": [
+     0.852,
+     0.829
+    ],
+    "l0.5": [
+     0.872,
+     0.849
+    ],
+    "l0.7": [
+     0.828,
+     0.854
+    ]
+   }
+  },
+  "S5_profil": {
+   "score": 7.5,
+   "mess": "Kopf-Profil IoU 0.825 (bbox-normiert)"
+  },
+  "S6_ruecken": {
+   "score": 10.0,
+   "mess": "IoU 0.964"
+  },
+  "S7_zusaetze": {
+   "score": 9.0,
+   "mess": "Blume Abstand 2 px, Flaeche x1.02; Tuch-IoU 0.854; Blume ohne Kontakt zum Kopf in: keiner Ansicht {\"front\": 0.96, \"q34_r0.3\": 0.9, \"q34_r0.5\": 0.87, \"q34_r0.7\": 0.93, \"q34_l0.5\": 0.88, \"q34_l0.7\": 0.8, \"side_stand\": 0.33}"
+  },
+  "S8_rute": {
+   "score": 7.0,
+   "mess": "Urteil nach 3 Kriterien: unveraendert zu R8 (vorn Rand an der Huefte, kein runder Bausch; hinten mittig mit Creme; Profil buschig, nicht hoch ueber dem Ruecken)."
+  },
+  "S9_linien": {
+   "score": 7.5,
+   "mess": "Urteil: Beine vorn ohne Doppellinien, runde Oberkante wie gezeichnet; Rest-Spritzer an der Beinoberkante in 3/4, Profil-Auge verzerrt."
+  },
+  "S10_mimik_sprechen": {
+   "score": 9.3,
+   "mess": "SSIM min 0.859, Mittel 0.864",
+   "je": {
+    "expr_happy": 0.86,
+    "expr_joy": 0.871,
+    "expr_sneaky": 0.866,
+    "expr_shock": 0.866,
+    "expr_sleep": 0.872,
+    "expr_think": 0.865,
+    "expr_wow": 0.861,
+    "expr_alert": 0.864,
+    "expr_guilty": 0.865,
+    "talk_front_01": 0.86,
+    "talk_front_09": 0.859,
+    "talk_front_04": 0.86
+   }
+  },
+  "S11_kamerafahrt": {
+   "score": 7.5,
+   "mess": "Urteil: wie R8; Blume in l-Ansichten jetzt <= 2,2 % daneben, Profil-Auge verzerrt, Nase springt bei ~52 Grad auf."
+  }
+ },
+ "gesamt": 7.0,
+ "regel": "Gesamt = niedrigster Einzelwert",
+ "schwaechste3": [
+  "S8_rute",
+  "S5_profil",
+  "S9_linien"
+ ]
+}

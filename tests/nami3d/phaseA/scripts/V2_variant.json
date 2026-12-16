@@ -1,0 +1,33 @@
+{
+ "eye_r": 0.0213,
+ "muzzle_dy": -0.02,
+ "snout_ry": 0.044,
+ "forehead": true,
+ "ears": {
+  "h": 0.08,
+  "w": 0.084,
+  "t": 0.026,
+  "x": 0.066,
+  "pitch": 10,
+  "fold": false
+ },
+ "lids": {
+  "neutral": [
+   30,
+   -46
+  ],
+  "freudig": [
+   32,
+   -30
+  ],
+  "redend": [
+   32,
+   -44
+  ],
+  "wow": [
+   48,
+   -52
+  ]
+ },
+ "lid_tilt": 12
+}

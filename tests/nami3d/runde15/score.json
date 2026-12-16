@@ -1,0 +1,96 @@
+{
+ "punkte": {
+  "S1_front_silhouette": {
+   "score": 10.0,
+   "mess": "IoU ohne Rutenfeld 0.983 (Regel ab R7); mit Rute 0.932"
+  },
+  "S2_gesicht_front": {
+   "score": 9.2,
+   "mess": "SSIM Gesicht 0.877 (Gegenprobe sigma3 0.938)",
+   "ssim_s3": 0.938
+  },
+  "S3_farben": {
+   "score": 9.9,
+   "mess": "DeltaE {\"fell\": 5.8, \"creme\": 0.5, \"teal\": 3.3, \"pink\": 6.2}"
+  },
+  "S4_dreiviertel": {
+   "score": 8.2,
+   "mess": "Kopf-IoU Mittel 0.873, Gesichts-SSIM Mittel 0.844 (nur Kopf oberhalb Halstuch, Regel ab R4)",
+   "je": {
+    "r0.3": [
+     0.932,
+     0.86
+    ],
+    "r0.5": [
+     0.888,
+     0.834
+    ],
+    "r0.7": [
+     0.852,
+     0.831
+    ],
+    "l0.5": [
+     0.868,
+     0.847
+    ],
+    "l0.7": [
+     0.822,
+     0.848
+    ]
+   }
+  },
+  "S5_profil": {
+   "score": 5.9,
+   "mess": "Kopf ohne Ohren: IoU 0.918, SSIM sigma3 0.728 (roh 0.672) (Regel ab R13); Merkmale ok, Abw. {\"auge\": 0.007, \"augengroesse\": 0.001, \"nase\": 0.008}, Mund px 1769; Ohren-Urteil 8: Urteil (Blumenseite gemessen, andere Seite als Urteil): Blumenseite: spitzes Ohr plausibel, Blume jetzt als gezeichnete Bluete vor dem Ohr; andere Seite: Knick-Ohr erkennbar, Blume von hinten am Ohr sichtbar (jetzt flaechig statt Kante), je ein Stirnfleck; Rest: Ohr-Innenstriche als Streifen auf dem Oberkopf. | alte Regel (mit Ohren) IoU 0.828 = 7.6",
+   "alt": 7.6,
+   "ssim_roh": 0.672,
+   "ssim_s3": 0.728,
+   "iou": 0.918
+  },
+  "S6_ruecken": {
+   "score": 10.0,
+   "mess": "IoU 0.955"
+  },
+  "S7_zusaetze": {
+   "score": 9.0,
+   "mess": "Blume Abstand 3 px, Flaeche x1.00; Tuch-IoU 0.854; Blume ohne Kontakt zum Kopf in: keiner Ansicht {\"front\": 0.76, \"q34_r0.3\": 0.62, \"q34_r0.5\": 0.55, \"q34_r0.7\": 0.69, \"q34_l0.5\": 0.53, \"q34_l0.7\": 0.58, \"side_stand\": 0.48}"
+  },
+  "S8_rute": {
+   "score": 8.0,
+   "mess": "Urteil: unveraendert seit R10 (vorn runder Bausch an der Huefte, Profil hoch und buschig, hinten ca. 25 % seitlich)."
+  },
+  "S9_linien": {
+   "score": 8.0,
+   "mess": "Urteil: Blume jetzt mit den gezeichneten Bluetenblatt-Linien (vorher keine Einzelkonturen); Rest: Strichreste an Ohr/Hinterkopf in Seiten- und Rueckenschraegen, Spritzer an der Beinoberkante in 3/4."
+  },
+  "S10_mimik_sprechen": {
+   "score": 9.0,
+   "mess": "SSIM min 0.850, Mittel 0.875",
+   "je": {
+    "expr_happy": 0.877,
+    "expr_joy": 0.888,
+    "expr_sneaky": 0.883,
+    "expr_shock": 0.883,
+    "expr_sleep": 0.889,
+    "expr_think": 0.883,
+    "expr_wow": 0.878,
+    "expr_alert": 0.881,
+    "expr_guilty": 0.883,
+    "talk_front_01": 0.85,
+    "talk_front_09": 0.85,
+    "talk_front_04": 0.851
+   }
+  },
+  "S11_kamerafahrt": {
+   "score": 8.0,
+   "mess": "Urteil Orbit: Profile ruhig, Blume dreht sich weich zur Kamera und wird nie zur Kante; bei ~50-65 Grad auf der Blumenseite wirkt die Blume schmal und flach (duennes Plaettchen), Auge kurz gestaucht, Hinterkopf streifig."
+  }
+ },
+ "gesamt": 5.9,
+ "regel": "Gesamt = niedrigster Einzelwert",
+ "schwaechste3": [
+  "S5_profil",
+  "S8_rute",
+  "S9_linien"
+ ]
+}

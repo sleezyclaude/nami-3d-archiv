@@ -1,0 +1,91 @@
+{
+ "punkte": {
+  "S1_front_silhouette": {
+   "score": 8.8,
+   "mess": "IoU 0.941"
+  },
+  "S2_gesicht_front": {
+   "score": 8.9,
+   "mess": "SSIM Gesicht 0.866"
+  },
+  "S3_farben": {
+   "score": 9.4,
+   "mess": "DeltaE {\"fell\": 7.0, \"creme\": 1.4, \"teal\": 4.6, \"pink\": 7.1}"
+  },
+  "S4_dreiviertel": {
+   "score": 4.0,
+   "mess": "Kopf-IoU Mittel 0.810, Gesichts-SSIM Mittel 0.697 (nur Kopf oberhalb Halstuch, Regel ab R4)",
+   "je": {
+    "r0.3": [
+     0.905,
+     0.726
+    ],
+    "r0.5": [
+     0.826,
+     0.692
+    ],
+    "r0.7": [
+     0.758,
+     0.681
+    ],
+    "l0.5": [
+     0.806,
+     0.697
+    ],
+    "l0.7": [
+     0.757,
+     0.687
+    ]
+   }
+  },
+  "S5_profil": {
+   "score": 6.9,
+   "mess": "Kopf-Profil IoU 0.807 (bbox-normiert)"
+  },
+  "S6_ruecken": {
+   "score": 9.8,
+   "mess": "IoU 0.947"
+  },
+  "S7_zusaetze": {
+   "score": 9.1,
+   "mess": "Blume Abstand 3 px, Flaeche x1.00; Tuch-IoU 0.837"
+  },
+  "S8_rute": {
+   "score": 4.0,
+   "mess": "Urteil: Rute setzt jetzt an der Kruppe an, steigt auf, legt sich ueber den Ruecken zur linken Koerperseite (Bild-rechts, wie in der Frontzeichnung), Spitze auf der Flanke. Von hinten liest sie sich als Ringelrute auf der Seite, im Profil aber noch als zu duenner, hoch stehender Bogen; Creme-Unterseite zu schmal; Spirale der Rueckenzeichnung fehlt."
+  },
+  "S9_linien": {
+   "score": 5.0,
+   "mess": "Urteil: Aussenkontur trifft jetzt die Silhouette (Netz um Huellen-Dicke eingezogen, Front-IoU 0,913 -> 0,941). Innere Linien (Beine, Brust) kommen weiter nur aus der Frontzeichnung und verschmieren ab ~40 Grad; im Profil fehlen sie."
+  },
+  "S10_mimik_sprechen": {
+   "score": 9.5,
+   "mess": "SSIM min 0.866, Mittel 0.868",
+   "je": {
+    "expr_happy": 0.866,
+    "expr_joy": 0.873,
+    "expr_sneaky": 0.87,
+    "expr_shock": 0.868,
+    "expr_sleep": 0.873,
+    "expr_think": 0.868,
+    "expr_wow": 0.867,
+    "expr_alert": 0.867,
+    "expr_guilty": 0.869,
+    "talk_front_01": 0.866,
+    "talk_front_09": 0.866,
+    "talk_front_04": 0.866
+   }
+  },
+  "S11_kamerafahrt": {
+   "score": 7.0,
+   "mess": "Urteil (Orbit/Push/Kran/Drehung): kein Springen, kein Flackern, kein Durchdringen. Abzug: Gesicht schmiert bei 60-120 Grad (Frontprojektion auf gedrehtem Kopf), Rute im Profil wie ein Henkel."
+  }
+ },
+ "gesamt": 4.0,
+ "regel": "Gesamt = niedrigster Einzelwert",
+ "schwaechste3": [
+  "S4_dreiviertel",
+  "S8_rute",
+  "S9_linien"
+ ]
+}

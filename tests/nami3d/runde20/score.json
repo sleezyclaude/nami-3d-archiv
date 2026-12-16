@@ -1,0 +1,96 @@
+{
+ "punkte": {
+  "S1_front_silhouette": {
+   "score": 10.0,
+   "mess": "IoU ohne Rutenfeld 0.988 (Regel ab R7); mit Rute 0.929"
+  },
+  "S2_gesicht_front": {
+   "score": 9.2,
+   "mess": "SSIM Gesicht 0.876 (Gegenprobe sigma3 0.937)",
+   "ssim_s3": 0.937
+  },
+  "S3_farben": {
+   "score": 9.9,
+   "mess": "DeltaE {\"fell\": 5.8, \"creme\": 0.5, \"teal\": 3.3, \"pink\": 6.2}"
+  },
+  "S4_dreiviertel": {
+   "score": 8.2,
+   "mess": "Kopf-IoU Mittel 0.873, Gesichts-SSIM Mittel 0.844 (nur Kopf oberhalb Halstuch, Regel ab R4)",
+   "je": {
+    "r0.3": [
+     0.932,
+     0.86
+    ],
+    "r0.5": [
+     0.888,
+     0.834
+    ],
+    "r0.7": [
+     0.852,
+     0.831
+    ],
+    "l0.5": [
+     0.868,
+     0.847
+    ],
+    "l0.7": [
+     0.822,
+     0.848
+    ]
+   }
+  },
+  "S5_profil": {
+   "score": 6.2,
+   "mess": "Kopf ohne Ohren: IoU 0.918, SSIM sigma3 0.737 (roh 0.683) (Regel ab R13); Merkmale ok, Abw. {\"auge\": 0.006, \"augengroesse\": 0.001, \"nase\": 0.008}, Mund px 1737; Ohren-Urteil 8.5: Urteil (Blumenseite gemessen, andere Seite als Urteil): Ohren beidseitig plausibel, Knick-Ohr auf der anderen Seite erkennbar, Blume von hinten am Ohr sichtbar, je ein Stirnfleck; die Bogen-Streifen auf dem Oberkopf sind weg; Rest: ein kurzer Strich am Ohransatz der anderen Seite. | alte Regel (mit Ohren) IoU 0.828 = 7.6",
+   "alt": 7.6,
+   "ssim_roh": 0.683,
+   "ssim_s3": 0.737,
+   "iou": 0.918
+  },
+  "S6_ruecken": {
+   "score": 10.0,
+   "mess": "IoU 0.961"
+  },
+  "S7_zusaetze": {
+   "score": 9.0,
+   "mess": "Blume Abstand 3 px, Flaeche x1.00; Tuch-IoU 0.854; Blume ohne Kontakt zum Kopf in: keiner Ansicht {\"front\": 0.76, \"q34_r0.3\": 0.62, \"q34_r0.5\": 0.55, \"q34_r0.7\": 0.69, \"q34_l0.5\": 0.53, \"q34_l0.7\": 0.58, \"side_stand\": 0.48}"
+  },
+  "S8_rute": {
+   "score": 8.5,
+   "mess": "Urteil: hinten jetzt fast mittig (ca. 10 % seitlich statt 25 %, cremefarbene Unterseite sichtbar), Profil hoch und buschig; vorn nur ein kleiner Bausch an der rechten Huefte (Zeichnung: grosser Bausch seitlich - widerspricht der mittigen Rueckenzeichnung, beides zugleich geht mit einer Rute nicht)."
+  },
+  "S9_linien": {
+   "score": 8.5,
+   "mess": "Urteil: Blume mit gezeichneten Blatt-Linien; Hinterkopf und Seiten ohne die frueheren Bogen-Streifen (Rueckenzeichnung nur noch auf der Rueckflaeche); Rest: kurze Strichreste am Ohransatz, Spritzer an der Beinoberkante in 3/4, pinke Randfransen links an der Blume."
+  },
+  "S10_mimik_sprechen": {
+   "score": 8.9,
+   "mess": "SSIM min 0.846, Mittel 0.873",
+   "je": {
+    "expr_happy": 0.876,
+    "expr_joy": 0.887,
+    "expr_sneaky": 0.883,
+    "expr_shock": 0.882,
+    "expr_sleep": 0.888,
+    "expr_think": 0.882,
+    "expr_wow": 0.877,
+    "expr_alert": 0.88,
+    "expr_guilty": 0.882,
+    "talk_front_01": 0.849,
+    "talk_front_09": 0.846,
+    "talk_front_04": 0.85
+   }
+  },
+  "S11_kamerafahrt": {
+   "score": 8.7,
+   "mess": "Urteil Orbit: Hinterkopf sauber, Profile ruhig, Auge im ganzen Uebergang (50-75 Grad) gezeichnet mit Kontur und Wimpern, kein Doppelauge; Rest: bei ca. 65-73 Grad kleine graue Doppel-Glanzpunkte, auf der Blumenseite etwas deutlicher; Blume bei 50-65 Grad schmal."
+  }
+ },
+ "gesamt": 6.2,
+ "regel": "Gesamt = niedrigster Einzelwert",
+ "schwaechste3": [
+  "S5_profil",
+  "S4_dreiviertel",
+  "S8_rute"
+ ]
+}

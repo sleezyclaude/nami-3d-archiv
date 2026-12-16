@@ -1,0 +1,29 @@
+{
+ "A": {
+  "front": 0.999,
+  "back": 0.999,
+  "side": {
+   "iou": 0.444,
+   "gespiegelt": false
+  },
+  "q34": 0.999
+ },
+ "B": {
+  "front": 0.973,
+  "back": 0.901,
+  "side": {
+   "iou": 0.247,
+   "gespiegelt": true
+  },
+  "q34": 0.762
+ },
+ "C": {
+  "front": 0.735,
+  "back": 0.695,
+  "side": {
+   "iou": 0.472,
+   "gespiegelt": true
+  },
+  "q34": 0.651
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "punkte": {
+  "S1_front_silhouette": {
+   "score": 6.9,
+   "mess": "IoU 0.913"
+  },
+  "S2_gesicht_front": {
+   "score": 7.0,
+   "mess": "SSIM Gesicht 0.811"
+  },
+  "S3_farben": {
+   "score": 9.4,
+   "mess": "DeltaE {\"fell\": 7.0, \"creme\": 1.4, \"teal\": 4.6, \"pink\": 7.1}"
+  },
+  "S4_dreiviertel": {
+   "score": 0.0,
+   "mess": "Kopf-IoU Mittel 0.724, Gesichts-SSIM Mittel 0.612 (nur Kopf oberhalb Halstuch, Regel ab R4)",
+   "je": {
+    "r0.3": [
+     0.824,
+     0.59
+    ],
+    "r0.5": [
+     0.729,
+     0.617
+    ],
+    "r0.7": [
+     0.66,
+     0.605
+    ],
+    "l0.5": [
+     0.743,
+     0.631
+    ],
+    "l0.7": [
+     0.663,
+     0.618
+    ]
+   }
+  },
+  "S5_profil": {
+   "score": 4.9,
+   "mess": "Kopf-Profil IoU 0.748 (bbox-normiert)"
+  },
+  "S6_ruecken": {
+   "score": 7.5,
+   "mess": "IoU 0.912"
+  },
+  "S7_zusaetze": {
+   "score": 6.2,
+   "mess": "Blume Abstand 10 px, Flaeche x1.06; Tuch-IoU 0.854"
+  },
+  "S8_rute": {
+   "score": 3.0,
+   "mess": "Urteil (Drehung/Tafel): Rute ist ein buschiger Schlauch mit Creme-Unterseite, wirkt aber von hinten wie ein seitlich abstehender Arm und im Profil wie ein Henkel hinter dem Koerper; keine hohe Sichel, die auf dem Ruecken liegt. Die Spirale der Rueckenzeichnung fehlt."
+  },
+  "S9_linien": {
+   "score": 5.0,
+   "mess": "Urteil: Aussenkontur (invertierte Huelle) gleichmaessig in jeder Ansicht; Blume/Tuchknoten jetzt mit Tusche. Innere Linien (Beine, Brust, Wangen) stammen aus der Frontzeichnung und verschmieren ab ~40 Grad zu Streifen; im Profil fast keine inneren Linien."
+  },
+  "S10_mimik_sprechen": {
+   "score": 7.7,
+   "mess": "SSIM min 0.811, Mittel 0.813",
+   "je": {
+    "expr_happy": 0.811,
+    "expr_joy": 0.818,
+    "expr_sneaky": 0.815,
+    "expr_shock": 0.813,
+    "expr_sleep": 0.819,
+    "expr_think": 0.813,
+    "expr_wow": 0.812,
+    "expr_alert": 0.813,
+    "expr_guilty": 0.814,
+    "talk_front_01": 0.811,
+    "talk_front_09": 0.811,
+    "talk_front_04": 0.812
+   }
+  },
+  "S11_kamerafahrt": {
+   "score": 7.0,
+   "mess": "Urteil (Orbit/Push/Kran/Drehung): kein Springen, kein Flackern, kein Durchdringen gesehen; Abzug fuer verzerrte Gesichtsprojektion bei 60-120 Grad (Schnauze/Wange schmieren) und fuer die Rute, die in der Drehung als Henkel absteht."
+  }
+ },
+ "gesamt": 0.0,
+ "regel": "Gesamt = niedrigster Einzelwert",
+ "schwaechste3": [
+  "S4_dreiviertel",
+  "S8_rute",
+  "S5_profil"
+ ]
+}

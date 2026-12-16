@@ -1,0 +1,37 @@
+{
+ "video": "/mnt/project-files/projekt-b-blender/episodes/f22/nami_22_blender_ohne_text.mp4",
+ "fps": 30.0,
+ "frames": 1111,
+ "cuts": [
+  21.57
+ ],
+ "cuts_per_min": 1.6,
+ "shots": [
+  {
+   "start": 0.0,
+   "dur": 21.57,
+   "speed_med": 0.263,
+   "speed_p95": 2.135,
+   "acc_p95": 4.01,
+   "jerk_med": 6.0,
+   "jerk_p95": 77.9,
+   "jerk_rel": 275.1,
+   "turns": 6,
+   "still": 0.0,
+   "kind": "track/pan"
+  },
+  {
+   "start": 21.57,
+   "dur": 15.47,
+   "speed_med": 0.396,
+   "speed_p95": 4.991,
+   "acc_p95": 33.49,
+   "jerk_med": 11.9,
+   "jerk_p95": 1276.8,
+   "jerk_rel": 3066.4,
+   "turns": 39,
+   "still": 0.0,
+   "kind": "track/pan"
+  }
+ ]
+}

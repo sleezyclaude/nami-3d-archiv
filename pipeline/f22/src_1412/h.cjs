@@ -1,0 +1,3 @@
+const { chromium } = require(process.env.HOME + '/tools/node_modules/playwright');const fs=require('fs');
+(async()=>{const b=await chromium.launch({executablePath:'/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell'});const p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));p.on('console',m=>console.log(m.text()));
+await p.setContent('<html></html>');await p.addScriptTag({path:'/tmp/wolf/'+(process.argv[2]||'wolf')+'.js'});const o=await p.evaluate(()=>window.OUT);const m=await p.evaluate(()=>window.META);for(const k in o)fs.writeFileSync('/tmp/wolf/'+k+'.png',Buffer.from(o[k].split(',')[1],'base64'));fs.writeFileSync('/tmp/wolf/meta.json',JSON.stringify(m,null,1));await b.close();})();

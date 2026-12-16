@@ -1,0 +1,96 @@
+{
+ "punkte": {
+  "S1_front_silhouette": {
+   "score": 10.0,
+   "mess": "IoU ohne Rutenfeld 0.984 (Regel ab R7); mit Rute 0.932"
+  },
+  "S2_gesicht_front": {
+   "score": 8.7,
+   "mess": "SSIM Gesicht 0.860 (Gegenprobe sigma3 0.911)",
+   "ssim_s3": 0.911
+  },
+  "S3_farben": {
+   "score": 9.9,
+   "mess": "DeltaE {\"fell\": 5.8, \"creme\": 0.5, \"teal\": 3.3, \"pink\": 6.2}"
+  },
+  "S4_dreiviertel": {
+   "score": 8.3,
+   "mess": "Kopf-IoU Mittel 0.874, Gesichts-SSIM Mittel 0.845 (nur Kopf oberhalb Halstuch, Regel ab R4)",
+   "je": {
+    "r0.3": [
+     0.931,
+     0.858
+    ],
+    "r0.5": [
+     0.889,
+     0.834
+    ],
+    "r0.7": [
+     0.852,
+     0.83
+    ],
+    "l0.5": [
+     0.872,
+     0.849
+    ],
+    "l0.7": [
+     0.828,
+     0.855
+    ]
+   }
+  },
+  "S5_profil": {
+   "score": 4.8,
+   "mess": "Kopf ohne Ohren: IoU 0.917, SSIM sigma3 0.693 (roh 0.650) (Regel ab R13); Merkmale ok, Abw. {\"auge\": 0.006, \"augengroesse\": 0.001, \"nase\": 0.011}, Mund px 1763; Ohren-Urteil 8: Urteil: spitzes Ohr in Position und Groesse plausibel; Knick-Ohr in den Profil-Naehen (60-80 Grad) erkennbar, in der reinen Seitenansicht von der Blumenseite verdeckt; Ohr-Innenstriche aus der Frontzeichnung wirken seitlich als Streifen. | alte Regel (mit Ohren) IoU 0.826 = 7.5",
+   "alt": 7.5,
+   "ssim_roh": 0.65,
+   "ssim_s3": 0.693,
+   "iou": 0.917
+  },
+  "S6_ruecken": {
+   "score": 10.0,
+   "mess": "IoU 0.955"
+  },
+  "S7_zusaetze": {
+   "score": 9.0,
+   "mess": "Blume Abstand 2 px, Flaeche x1.02; Tuch-IoU 0.854; Blume ohne Kontakt zum Kopf in: keiner Ansicht {\"front\": 0.96, \"q34_r0.3\": 0.9, \"q34_r0.5\": 0.87, \"q34_r0.7\": 0.93, \"q34_l0.5\": 0.88, \"q34_l0.7\": 0.8, \"side_stand\": 0.33}"
+  },
+  "S8_rute": {
+   "score": 8.0,
+   "mess": "Urteil: wie R10-R12 (vorn runder Bausch an der Huefte, Profil hoch und buschig, hinten ca. 25 % seitlich)."
+  },
+  "S9_linien": {
+   "score": 8.0,
+   "mess": "Urteil: Profil-Gesicht jetzt aus der Zeichnung (Auge mit Wimpern, Creme-Maske, Mund) statt Wangen-Klumpen; Beine sauber; Rest: Strichreste an Ohr/Hinterkopf in den Rueckenschraegen, kleine Spritzer an der Beinoberkante in 3/4."
+  },
+  "S10_mimik_sprechen": {
+   "score": 9.3,
+   "mess": "SSIM min 0.860, Mittel 0.865",
+   "je": {
+    "expr_happy": 0.86,
+    "expr_joy": 0.871,
+    "expr_sneaky": 0.867,
+    "expr_shock": 0.866,
+    "expr_sleep": 0.872,
+    "expr_think": 0.866,
+    "expr_wow": 0.862,
+    "expr_alert": 0.864,
+    "expr_guilty": 0.866,
+    "talk_front_01": 0.86,
+    "talk_front_09": 0.86,
+    "talk_front_04": 0.861
+   }
+  },
+  "S11_kamerafahrt": {
+   "score": 8.0,
+   "mess": "Urteil Orbit: Profil-Gesicht lesbar und ruhig, Nase waechst weich ein; bei ~60-70 Grad kurz gestauchtes Auge im Uebergang, Hinterkopf in den Rueckenschraegen leicht streifig."
+  }
+ },
+ "gesamt": 4.8,
+ "regel": "Gesamt = niedrigster Einzelwert",
+ "schwaechste3": [
+  "S5_profil",
+  "S8_rute",
+  "S9_linien"
+ ]
+}
