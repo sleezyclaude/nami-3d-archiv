@@ -12,4 +12,4 @@ Look/Niedlichkeit 9 · Blume 8,5 · Ohren 8,5 · Bewegung 8 · Garten-Einbau 8 �
 
 ## Wo die neuesten Dateien liegen
 - PC: `C:\Users\mauri\Desktop\Claude\Nami-Blender\` (u. a. `tests\nami3d\`, `shiba_c\` mit v1f-Clips, z. B. `shiba_c/v1f_sequenz_voll.mp4`). **Die Stände vom 16.12. sind noch nicht im Transfer-Repo** (letzter Commit dort 15.12.). Beim nächsten PC-Start sichern (siehe INVENTAR.md).
-- Cloud-Vorschauen 16.12. (komprimiert): `projekt-b-blender/archiv-vorschauen-1612/` (vorher lose im Projektordner).
+- Cloud-Vorschauen 16.12. (komprimiert): `archiv/3d-projekt-b/vorschauen-1612/` (vorher lose im Projektordner).
